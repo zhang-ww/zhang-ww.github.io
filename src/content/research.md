@@ -1,6 +1,6 @@
 ## Job Market Paper
 
-### **[Adversarial Hiring,](https://drive.google.com/file/d/1ZPVd6xNJ5fmGWNWShzdBnYE0TZsAcgb7/view?usp=drive_link)** with Arjun Ramani
+### **[Adversarial Hiring,](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view?usp=sharing)** with Arjun Ramani
 
 <details>
 <summary>Abstract</summary>
