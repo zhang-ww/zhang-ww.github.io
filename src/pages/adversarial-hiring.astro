@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const paperUrl = 'https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view?usp=sharing';
+const pageUrl = new URL('/adversarial-hiring/', Astro.site);
+const description = 'Adversarial Hiring, by Whitney Zhang and Arjun Ramani.';
+---
+
+<BaseLayout
+  pageTitle="Adversarial Hiring"
+  heading="Adversarial Hiring"
+  current="research"
+  description={description}
+>
+  <Fragment slot="head">
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Adversarial Hiring" />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:site_name" content="Whitney Zhang" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Adversarial Hiring" />
+    <meta name="twitter:description" content={description} />
+    <meta name="citation_title" content="Adversarial Hiring" />
+    <meta name="citation_author" content="Zhang, Whitney" />
+    <meta name="citation_author" content="Ramani, Arjun" />
+    <meta http-equiv="refresh" content={`0; url=${paperUrl}`} />
+  </Fragment>
+
+  <p>
+    Opening the paper on Google Drive… If it does not open automatically,
+    <a href={paperUrl}>view “Adversarial Hiring”</a>.
+  </p>
+
+  <script is:inline define:vars={{ paperUrl }}>
+    window.location.replace(paperUrl);
+  </script>
+</BaseLayout>
