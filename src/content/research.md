@@ -9,6 +9,8 @@ We study the labor market consequences of technologies that affect signals in hi
 
 </details>
 
+[Tweet](https://twitter.com/whitneywzhang/status/1679567713348485125?s=20) · [Blog](https://arjunramani.substack.com/p/welcome-to-the-red-queen-economy?r=1as5ig&utm_campaign=post-expanded-share&utm_medium=web)
+*Press:* *[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/ai-resumes-cover-letters-have-employers-using-pre-internet-hiring-practices)* · *[FT](https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1)* · [Reason](https://reason.com/2026/12/09/ai-is-making-it-harder-to-get-a-job-but-not-for-the-reason-you-think/) · [The Economist](https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways) · [WSJ](https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72)
 ## Research
 
 ### **[Interpreting TSLS Estimators in Information Provision Experiments,](https://www.aeaweb.org/articles?id=10.1257/aeri.20240353)** with Vod Vilfort
